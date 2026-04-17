@@ -1,6 +1,6 @@
 const API_BASE_URL =
-  // "http://ec2-13-204-30-55.ap-south-1.compute.amazonaws.com:3000/api";
-  "http://localhost:3000/api";
+   "http://ec2-13-204-30-55.ap-south-1.compute.amazonaws.com:3000/api";
+  //"http://localhost:3000/api";
 
 // Add retry helper at the top of the file
 async function retryOperation(operation, maxRetries = 3, delay = 1000) {
